@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light" />
+    <meta name="description" content="سياسة خصوصية تطبيق دفتر البيت (Daftar Beit): بياناتك المالية على جهازك فقط، نسخة مصدّرة مشفرة ونسخ تلقائية على الجهاز موصوفة كما هي، حذف كامل من داخل التطبيق، وإفصاح واضح عن اتصالات سعر الصرف وML Kit وخدمة الكلام. Privacy policy for the Daftar Beit home ledger app." />
+    <link rel="icon" href="data:," />
+    <title>سياسة خصوصية دفتر البيت | Daftar Beit Privacy Policy</title>
+    <style>
+      button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) { min-height: 2.75rem; }
+      body { padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)); }
+
+      :root {
+        --brand: #0B6FB3;
+        --brand-dark: #084E7E;
+        --brand-soft: #E7F2F9;
+        --ink: #1C2B36;
+        --ink-soft: #47606F;
+        --bg: #F4F8FB;
+        --card: #FFFFFF;
+        --line: #D8E6EF;
+        --radius: 14px;
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Tahoma, Arial, sans-serif;
+        line-height: 1.85;
+        font-size: 17px;
+      }
+      a { color: var(--brand); }
+
+      /* ---------- Header ---------- */
+      .hero {
+        background: linear-gradient(160deg, var(--brand) 0%, var(--brand-dark) 100%);
+        color: #fff;
+        padding: 40px 20px 34px;
+      }
+      .hero-inner { max-width: 880px; margin: 0 auto; }
+      .hero .app-name {
+        font-size: 15px; font-weight: 600; opacity: .92; margin: 0 0 6px;
+        display: flex; align-items: center; gap: 10px;
+      }
+      .hero .app-name .mark {
+        width: 34px; height: 34px; border-radius: 9px; background: rgba(255,255,255,.16);
+        display: inline-flex; align-items: center; justify-content: center; flex: none;
+      }
+      .hero h1 { font-size: 34px; line-height: 1.35; margin: 0 0 8px; font-weight: 800; }
+      .hero .sub { margin: 0; font-size: 16px; opacity: .92; max-width: 640px; }
+      .hero .build-chip {
+        display: inline-block; margin-top: 16px; background: rgba(255,255,255,.14);
+        border: 1px solid rgba(255,255,255,.35); border-radius: 999px;
+        padding: 4px 14px; font-size: 13.5px;
+      }
+
+      .wrap { max-width: 880px; margin: 0 auto; padding: 22px 16px 48px; }
+
+      /* ---------- Language switch ---------- */
+      .langbar {
+        display: flex; gap: 8px; flex-wrap: wrap; align-items: center;
+        background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+        padding: 10px 12px; margin-bottom: 18px;
+      }
+      .langbar .lbl { font-size: 14px; color: var(--ink-soft); font-weight: 600; margin-inline-end: 2px; }
+      .langbar button {
+        border: 1px solid var(--line); background: #fff; color: var(--ink);
+        border-radius: 999px; padding: 6px 18px; font: inherit; font-size: 15px;
+        cursor: pointer; min-width: 44px;
+      }
+      .langbar button[aria-pressed="true"] {
+        background: var(--brand); border-color: var(--brand); color: #fff; font-weight: 700;
+      }
+      .langbar button:focus-visible, a:focus-visible { outline: 3px solid #7FB8DC; outline-offset: 2px; }
+
+      body[data-lang="ar"] .lang-en { display: none; }
+      body[data-lang="en"] .lang-ar { display: none; }
+
+      /* ---------- Cards ---------- */
+      .card {
+        background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+        padding: 22px 22px 8px; margin-bottom: 18px;
+      }
+      .card h2 {
+        font-size: 21px; margin: 0 0 14px; color: var(--brand-dark);
+        display: flex; align-items: baseline; gap: 10px;
+      }
+      .card h2 .num {
+        background: var(--brand-soft); color: var(--brand-dark); border-radius: 8px;
+        font-size: 14px; font-weight: 800; padding: 1px 9px; flex: none;
+      }
+      .card p { margin: 0 0 14px; }
+      .card ul { margin: 0 0 14px; padding-inline-start: 22px; }
+      .card li { margin-bottom: 8px; }
+      .card li::marker { color: var(--brand); }
+
+
+
+      /* ---------- Info table ---------- */
+      .info-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0 28px; }
+      .info-item { padding: 10px 0; border-bottom: 1px dashed var(--line); }
+      .info-item .k { font-size: 13.5px; color: var(--ink-soft); font-weight: 700; margin-bottom: 2px; }
+      .info-item .v { font-size: 16.5px; font-weight: 600; }
+      .ltr { direction: ltr; unicode-bidi: embed; }
+
+      /* ---------- TOC ---------- */
+      .toc { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+      .toc a {
+        background: var(--card); border: 1px solid var(--line); border-radius: 999px;
+        padding: 8px 14px; font-size: 14px; text-decoration: none; color: var(--ink);
+        display: inline-flex; align-items: center; min-height: 40px;
+      }
+      .toc a:hover { border-color: var(--brand); color: var(--brand-dark); }
+
+      .sms-note {
+        background: var(--brand-soft); border: 1px solid var(--line); border-radius: 10px;
+        padding: 12px 16px 2px; margin-bottom: 14px; font-size: 15.5px;
+      }
+
+      .en-block { direction: ltr; text-align: left; }
+      .en-block .card h2 .num { direction: ltr; }
+
+      footer {
+        max-width: 880px; margin: 0 auto; padding: 0 16px 40px;
+        color: var(--ink-soft); font-size: 14px; text-align: center;
+      }
+
+      @media (max-width: 640px) {
+        body { font-size: 16px; }
+        .hero { padding: 30px 16px 26px; }
+        .hero h1 { font-size: 27px; }
+        .card { padding: 18px 16px 4px; }
+        .info-grid { grid-template-columns: 1fr; }
+      }
+      @media print {
+        .langbar, .toc { display: none; }
+        body[data-lang] .lang-en, body[data-lang] .lang-ar { display: block; }
+        body { background: #fff; }
+      }
+    </style>
+  </head>
+  <body data-lang="both">
+
+    <header class="hero">
+      <div class="hero-inner">
+        <p class="app-name">
+          <span class="mark" aria-hidden="true">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+          </span>
+          دفتر البيت · Daftar Beit
+        </p>
+        <h1>سياسة الخصوصية</h1>
+        <p class="sub">كيف يتعامل تطبيق «دفتر البيت» مع بياناتك: أين تُحفظ، ومتى تتصل بخدمات خارجية، وكيف تحذفها نهائيًا.</p>
+        <span class="build-chip">تخصّ نسخة النشر الأولى على Google Play ‏(nosms) — إصدار 2.1.2-g ‏(403)</span>
+      </div>
+    </header>
+
+    <div class="wrap">
+
+      <div class="langbar" role="group" aria-label="Language / اللغة">
+        <span class="lbl">العرض:</span>
+        <button type="button" data-setlang="ar" aria-pressed="false">العربية</button>
+        <button type="button" data-setlang="en" aria-pressed="false">English</button>
+        <button type="button" data-setlang="both" aria-pressed="true">كلاهما</button>
+      </div>
+
+
+      <!-- ============ بطاقة المعلومات ============ -->
+      <section class="card lang-ar" aria-labelledby="info-ar-h">
+        <h2 id="info-ar-h">بيانات هذه السياسة</h2>
+        <div class="info-grid">
+          <div class="info-item"><div class="k">اسم التطبيق</div><div class="v">دفتر البيت <span class="ltr">(Daftar Beit)</span></div></div>
+          <div class="info-item"><div class="k">حزمة التطبيق</div><div class="v ltr">com.daftarbeit.app</div></div>
+          <div class="info-item"><div class="k">المطوّر</div><div class="v"><span class="ltr">M.Habotta</span></div></div>
+          <div class="info-item"><div class="k">بريد التواصل للخصوصية</div><div class="v"><a class="ltr" href="mailto:support@daftarbeit.app">support@daftarbeit.app</a></div></div>
+          <div class="info-item"><div class="k">تاريخ السريان</div><div class="v">11 ديسمبر 2026</div></div>
+          <div class="info-item"><div class="k">آخر تحديث</div><div class="v">11 ديسمبر 2026</div></div>
+        </div>
+        <p style="margin-top:12px;">تنطبق هذه السياسة على تطبيق «دفتر البيت» بنسخة النشر الأولى <span class="ltr">(nosms)</span>، إصدار 2.1.2-g. قسم «رسائل البنك» أدناه يخص نسخة مختلفة مذكورًا للشفافية فقط، والميزة غير موجودة في هذه النسخة إطلاقًا.</p>
+      </section>
+      <section class="card lang-en en-block" aria-labelledby="info-en-h">
+        <h2 id="info-en-h">About this policy</h2>
+        <div class="info-grid">
+          <div class="info-item"><div class="k">App name</div><div class="v">Daftar Beit (دفتر البيت)</div></div>
+          <div class="info-item"><div class="k">Package</div><div class="v">com.daftarbeit.app</div></div>
+          <div class="info-item"><div class="k">Developer</div><div class="v">M.Habotta</div></div>
+          <div class="info-item"><div class="k">Privacy contact email</div><div class="v"><a href="mailto:support@daftarbeit.app">support@daftarbeit.app</a></div></div>
+          <div class="info-item"><div class="k">Effective date</div><div class="v">11 December 2026</div></div>
+          <div class="info-item"><div class="k">Last updated</div><div class="v">11 December 2026</div></div>
+        </div>
+        <p style="margin-top:12px;">This policy applies to the first Google Play release build of Daftar Beit (the <em>nosms</em> build), version 2.1.2-g. The “Bank SMS” section below concerns a different build, included for transparency only; that feature is not present in this build at all.</p>
+      </section>
+
+      <!-- ============ فهرس عربي ============ -->
+      <nav class="toc lang-ar" aria-label="أقسام السياسة بالعربية">
+        <a href="#ar-1">بياناتك على جهازك</a>
+        <a href="#ar-2">النسخ الاحتياطية والتصدير</a>
+        <a href="#ar-3">الصوت والصور</a>
+        <a href="#ar-4">أسعار الصرف</a>
+        <a href="#ar-5">الإشعارات والويدجت</a>
+        <a href="#ar-6">رسائل البنك (نسخة أخرى)</a>
+        <a href="#ar-7">الأذونات</a>
+        <a href="#ar-8">حذف بياناتك</a>
+        <a href="#ar-9">الأطفال والتغييرات</a>
+        <a href="#ar-10">التواصل</a>
+      </nav>
+      <nav class="toc lang-en" aria-label="Policy sections in English" style="direction:ltr;">
+        <a href="#en-1">Your data on your device</a>
+        <a href="#en-2">Backups &amp; exports</a>
+        <a href="#en-3">Voice &amp; photos</a>
+        <a href="#en-4">Exchange rates</a>
+        <a href="#en-5">Notifications &amp; widget</a>
+        <a href="#en-6">Bank SMS (other build)</a>
+        <a href="#en-7">Permissions</a>
+        <a href="#en-8">Deleting your data</a>
+        <a href="#en-9">Children &amp; changes</a>
+        <a href="#en-10">Contact</a>
+      </nav>
+
+      <!-- ============ العربية ============ -->
+      <div class="lang-ar">
+        <section class="card" id="ar-1">
+          <h2><span class="num">1</span> بياناتك على جهازك</h2>
+          <p>يسجّل دفتر البيت العمليات والحسابات والديون والالتزامات والجمعيات والتصنيفات والأشخاص في قاعدة بيانات محلية على هاتفك فقط. لا توجد أي نسخة منها على أي خادم لدينا، ولا نستطيع الوصول إليها.</p>
+          <p>لا حساب ولا تسجيل دخول: لا يطلب التطبيق بريدًا إلكترونيًا ولا رقم هاتف ولا حساب Google. الاسم الذي تكتبه أول مرة يُحفظ على جهازك لتحيّتك فقط.</p>
+          <p>هذا لا يعني أن التطبيق لا يتصل بالإنترنت أبدًا؛ توجد اتصالات محدودة عند استخدامك ميزات بعينها (أسعار الصرف، تنزيل نموذج قراءة الإيصالات، وبيانات تشخيص مكتبة القراءة، وخدمة الكلام في نظام هاتفك) وهي موضحة بالتفصيل في الأقسام التالية.</p>
+        </section>
+
+        <section class="card" id="ar-2">
+          <h2><span class="num">2</span> النسخ الاحتياطية والتصدير</h2>
+          <ul>
+            <li>النسخة الاحتياطية اليدوية التي تصدّرها مشفرة بكلمة سر تختارها أنت (AES-256-GCM)، ولا تُحفظ كلمة السر في أي مكان.</li>
+            <li>النسخ التلقائية اليومية مفعّلة افتراضيًا، وتُحفظ بصيغة JSON غير مشفرة داخل مساحة التطبيق الخاصة على جهازك فقط، ويُحتفظ بآخر ٧ نسخ، ووقتها الافتراضي نحو الثالثة فجرًا وقابل للتغيير. يمكنك إيقافها وحذف نسخها من: المزيد ← البيانات والنسخ الاحتياطي، أو حذفها كلها ضمن «حذف كل البيانات». ونسخة الأمان التي تُحفظ قبل أي استعادة غير مشفرة أيضًا وتُحفظ داخل مساحة التطبيق الخاصة، ويُحتفظ بآخر ٣ نسخ، وتُحذف ضمن «حذف كل البيانات» أو بحذف التطبيق. هذه النسخ لا تغادر جهازك بفعل التطبيق، لكنها ليست مشفرة: من يصل إلى ملفات التطبيق على جهاز مفتوح أو مخترق قد يقرأها.</li>
+            <li>قاعدة البيانات نفسها داخل مساحة التطبيق الخاصة وغير مشفرة بذاتها؛ قفل الرمز (PIN) والبصمة يمنعان فتح التطبيق ولا يشفرّان البيانات. من يصل إلى ملفات التطبيق على جهاز مفتوح أو مخترق قد يقرأ البيانات.</li>
+            <li>ملفات التصدير التي تصنعها بنفسك (CSV وExcel وPDF وتقارير المشاركة والطباعة) غير مشفرة، وتبقى حيث حفظتها أو شاركتها؛ مسؤولية حفظها ومشاركتها عليك.</li>
+          </ul>
+        </section>
+
+        <section class="card" id="ar-3">
+          <h2><span class="num">3</span> الصوت والصور (OCR)</h2>
+          <p>قراءة الإيصالات تتم على جهازك بمكتبة التعرف على النص ML Kit من Google، وقد تُنزَّل بيانات نموذج القراءة عبر خدمات Google Play عند أول استخدام. تبقى الصور ونتائج القراءة على جهازك. قد ترسل مكتبة ML Kit إلى Google بيانات تشخيص وأداء عن عمل المكتبة نفسها وفق إفصاح Google الرسمي لبيانات ML Kit، ولا تشمل صورك أو عملياتك.</p>
+          <p>الإدخال الصوتي يستخدم خدمة التعرف على الكلام في نظام هاتفك، وقد تعالج هذه الخدمة الصوت خارج الجهاز حسب نوع هاتفك وإعداداته. لا يرسل التطبيق أي صوت أو صورة من عنده.</p>
+        </section>
+
+        <section class="card" id="ar-4">
+          <h2><span class="num">4</span> أسعار الصرف</h2>
+          <p>عند تحديث أسعار الصرف يرسل التطبيق طلبًا عبر اتصال مشفر (HTTPS) إلى خدمة ExchangeRate-API ‏(<span class="ltr">open.er-api.com</span>) يتضمن رمز العملة الأساسية فقط، دون أي من بياناتك أو عملياتك أو هويتك. قد تسجّل الخدمة عنوان الاتصال (IP) كأي موقع إلكتروني.</p>
+        </section>
+
+        <section class="card" id="ar-5">
+          <h2><span class="num">5</span> الإشعارات والويدجت</h2>
+          <p>الإشعارات محلية فقط وتُنشأ على جهازك دون أي خادم، وهي متوقفة افتراضيًا وتُفعَّل من الإعدادات. إن فعّلت قفل الرمز، تُخفى تفاصيل المبالغ من الإشعارات والويدجت ومعاينة التطبيقات الحديثة؛ وإن لم تفعّله، قد تظهر مبالغ على شاشة القفل أو الرئيسية بحسب إعدادات جهازك.</p>
+        </section>
+
+        <section class="card" id="ar-6">
+          <h2><span class="num">6</span> رسائل البنك (ميزة اختيارية — نسخة sms فقط)</h2>
+          <div class="sms-note"><p><strong>هذه الميزة غير موجودة في نسخة النشر الأولى (nosms) التي تنطبق عليها هذه السياسة.</strong> القسم التالي يصف نسخة مختلفة من التطبيق قد تصدر لاحقًا، ويُذكر هنا للشفافية فقط.</p></div>
+          <p>في النسخة التي تحتوي الميزة، هي متوقفة افتراضيًا ولا تعمل إلا بعد موافقتك الصريحة في حوار إفصاح يظهر قبل طلب إذن النظام. إن فعّلتها، يفحص التطبيق على جهازك فقط نصوص رسائل الوارد بحثًا عن عمليات بنكية؛ الفحص الأول وإعادة الفحص اليدوية بلا حد زمني، فيشملان كل رسائل الوارد المحفوظة على الهاتف، بينما الفحوص اللاحقة تقتصر على ما وصل منذ آخر فحص. يخزّن التطبيق اقتراحًا بالمبلغ والنوع والجهة والتاريخ لتراجعه بنفسك، ولا يخزّن نص الرسالة، ولا يغادر محتواها جهازك أبدًا، ولا يُسجَّل أي شيء دون مراجعتك وتأكيدك. رسائل رموز التحقق تُرفض ولا تُقترح. وفي هذه النسخة وحدها يوجد في قائمة شاشة رسائل البنك بند «تقرير الفحص»: يعرض على الشاشة فقط حالة الأذونات وأعداد الرسائل والمرسِل وأول ٢٢ حرفًا من آخر ٨ رسائل واردة وسبب قبول كل منها أو رفضها، ولا يخزّن التقرير ولا يرسله؛ لكن نصه قابل للتحديد والنسخ، فلا تشاركه إلا بوعي. يمكنك إيقاف الميزة في أي وقت من الإعدادات.</p>
+        </section>
+
+        <section class="card" id="ar-7">
+          <h2><span class="num">7</span> الأذونات</h2>
+          <p>لا يطلب التطبيق أذونات كاميرا أو ميكروفون أو موقع أو تخزين خاصة به؛ التصوير واختيار الصور والإدخال الصوتي تتم عبر تطبيقات وخدمات النظام التي تختارها أنت. يستخدم التطبيق الإنترنت لتحديث أسعار الصرف، وقد تُنزَّل بيانات نموذج قراءة الإيصالات عبر خدمات Google Play كما في قسم الصوت والصور. ويستخدم البصمة لقفل التطبيق، والإشعارات للتنبيهات التي تفعّلها، وإعادة جدولة التنبيهات بعد إعادة تشغيل الهاتف. أذونات الرسائل موجودة فقط في نسخة sms وبعد موافقتك.</p>
+        </section>
+
+        <section class="card" id="ar-8">
+          <h2><span class="num">8</span> حذف بياناتك</h2>
+          <p>يمكنك حذف جميع بياناتك في أي وقت من: المزيد ← البيانات والنسخ الاحتياطي ← حذف كل البيانات، أو بحذف التطبيق نفسه. يشمل الحذف العمليات والحسابات والأشخاص والتصنيفات المخصصة والإعدادات ورمز القفل واقتراحات رسائل البنك والنسخ التلقائية ونسخ الأمان على الجهاز، ويعيد التطبيق إلى شاشة الإعداد الأولى. الحذف نهائي ولا توجد لدينا نسخة لإعادتها. الملفات التي صدّرتها بنفسك خارج التطبيق تبقى حيث حفظتها ولا يحذفها التطبيق.</p>
+          <p>لا يوجد حساب مستخدم، فلا توجد بيانات على خوادمنا لحذفها.</p>
+        </section>
+
+        <section class="card" id="ar-9">
+          <h2><span class="num">9</span> الأطفال وتغييرات مستقبلية</h2>
+          <p><strong>الأطفال:</strong> التطبيق أداة تتبع مالي شخصي للبالغين، وليس موجّهًا للأطفال.</p>
+          <p><strong>تغييرات مستقبلية:</strong> أي ميزة مستقبلية تحتاج إلى الإنترنت أو مشاركة البيانات (مثل مزامنة البيت) سيُعلَن عنها بوضوح قبل تفعيلها، وسيُحدَّث هذا النص وتاريخه قبل إتاحتها.</p>
+        </section>
+
+        <section class="card" id="ar-10">
+          <h2><span class="num">10</span> التواصل</h2>
+          <p>لأي سؤال عن الخصوصية: <a class="ltr" href="mailto:support@daftarbeit.app">support@daftarbeit.app</a></p>
+          <p>المطوّر: <span class="ltr">M.Habotta</span></p>
+        </section>
+      </div>
+
+      <!-- ============ English ============ -->
+      <div class="lang-en en-block">
+        <section class="card" id="en-1">
+          <h2><span class="num">1</span> Your data stays on your device</h2>
+          <p>Daftar Beit stores transactions, accounts, debts, commitments, ROSCAs (jam'iya), categories, and people in a local database on your phone only. There is no copy on any server of ours, and we cannot access it.</p>
+          <p>No account and no sign-in: the app asks for no email, phone number, or Google account. The name you type at first run is kept on your device only to greet you.</p>
+          <p>That does not mean the app never connects to the internet. A few features make limited connections when you use them — exchange-rate refresh, downloading the receipt-reading model, diagnostics sent by the reading library itself, and your phone's system speech service — all detailed in the sections below.</p>
+        </section>
+
+        <section class="card" id="en-2">
+          <h2><span class="num">2</span> Backups and exports</h2>
+          <ul>
+            <li>The manual backup you export is encrypted with a password you choose (AES-256-GCM); the password is stored nowhere.</li>
+            <li>Daily automatic backups are on by default and are stored as unencrypted JSON files inside the app's private storage on your device only, keeping the newest 7 copies; the default time is around 3 a.m. and can be changed. You can turn them off and delete their copies via More → Data & backup, or delete them all through “Delete all data”. The safety copy saved before any restore is also unencrypted, is kept in the app's private storage (newest 3), and is deleted through “Delete all data” or by uninstalling the app. These copies never leave your device through the app, but they are not encrypted: anyone who reaches the app's files on an unlocked or compromised device may read them.</li>
+            <li>The database itself lives in the app's private storage and is not encrypted as such; the PIN/biometric lock prevents opening the app and does not encrypt the data. Anyone who reaches the app's files on an unlocked or compromised device may read the data.</li>
+            <li>Export files you create yourself (CSV, Excel, PDF, shared/printed reports) are not encrypted and stay wherever you saved or shared them; keeping and sharing them safely is your responsibility.</li>
+          </ul>
+        </section>
+
+        <section class="card" id="en-3">
+          <h2><span class="num">3</span> Voice and photos (OCR)</h2>
+          <p>Receipt reading runs on your device with Google's ML Kit text recognition; the model data may download through Google Play services on first use. Photos and recognition results stay on your device. The ML Kit library may send Google diagnostics and performance data about the library itself, per Google's official ML Kit data disclosure; this does not include your photos or transactions.</p>
+          <p>Voice entry uses your phone's system speech-recognition service, which may process audio off-device depending on your phone and its settings. The app itself sends no audio or photo anywhere.</p>
+        </section>
+
+        <section class="card" id="en-4">
+          <h2><span class="num">4</span> Exchange rates</h2>
+          <p>When you refresh exchange rates, the app sends a request over an encrypted (HTTPS) connection to the ExchangeRate-API service (open.er-api.com) containing only your base currency code — none of your data, transactions, or identity. The service may log the connection address (IP) like any website.</p>
+        </section>
+
+        <section class="card" id="en-5">
+          <h2><span class="num">5</span> Notifications and widget</h2>
+          <p>Notifications are local only, created on your device with no server, off by default, and enabled in Settings. With the PIN lock on, amounts are hidden from notifications, the widget, and the recents preview; without it, amounts may show on your lock or home screen depending on device settings.</p>
+        </section>
+
+        <section class="card" id="en-6">
+          <h2><span class="num">6</span> Bank SMS (optional feature — sms build only)</h2>
+          <div class="sms-note"><p><strong>This feature is not present in the first release build (nosms) that this policy covers.</strong> The following describes a different build that may be released later, and is included here for transparency only.</p></div>
+          <p>In a build that contains it, the feature is off by default and runs only after your explicit consent in a disclosure dialog shown before the system permission prompt. If you enable it, the app scans, on your device only, the text of inbox messages looking for bank transactions; the first scan and a manual re-scan have no time limit and cover every inbox message stored on the phone, while later scans cover only what arrived since the last scan. The app stores a suggestion (amount, type, merchant, date) for you to review; it does not store message text, message content never leaves your device, and nothing is recorded without your review and confirmation. Verification-code (OTP) messages are rejected, never suggested. In that build only, the Bank SMS screen menu also has a “Scan report”: it displays on screen only permission states, message counts, and the sender plus the first 22 characters of the latest 8 inbox messages with the reason each was accepted or rejected; the report is neither stored nor sent, but its text can be selected and copied, so share it only deliberately. You can turn the feature off at any time in Settings.</p>
+        </section>
+
+        <section class="card" id="en-7">
+          <h2><span class="num">7</span> Permissions</h2>
+          <p>The app requests no camera, microphone, location, or storage permissions of its own; taking/choosing photos and voice entry go through system apps and services you pick. It uses the internet to refresh exchange rates, and the receipt-reading model data may download through Google Play services as described above. It uses biometrics for the app lock, notifications for reminders you enable, and re-scheduling reminders after reboot. SMS permissions exist only in the sms build and only after your consent.</p>
+        </section>
+
+        <section class="card" id="en-8">
+          <h2><span class="num">8</span> Deleting your data</h2>
+          <p>Delete everything at any time via More → Data &amp; backup → Delete all data, or by uninstalling the app. Deletion covers transactions, accounts, people, custom categories, settings, the PIN, bank-SMS suggestions, and automatic and safety copies on the device, and returns the app to first-run setup. It is permanent; we hold no copy to restore. Files you exported outside the app stay where you saved them and are not deleted by the app.</p>
+          <p>There is no user account, so there is no data on our servers to delete.</p>
+        </section>
+
+        <section class="card" id="en-9">
+          <h2><span class="num">9</span> Children and future changes</h2>
+          <p><strong>Children:</strong> The app is a personal finance tracker for adults and is not directed at children.</p>
+          <p><strong>Future changes:</strong> Any future feature that needs the internet or data sharing (such as household sync) will be announced clearly before it is enabled, and this policy and its date will be updated before it ships.</p>
+        </section>
+
+        <section class="card" id="en-10">
+          <h2><span class="num">10</span> Contact</h2>
+          <p>Privacy questions: <a href="mailto:support@daftarbeit.app">support@daftarbeit.app</a></p>
+          <p>Developer: M.Habotta</p>
+        </section>
+      </div>
+
+
+    </div>
+
+    <footer>
+      <p class="lang-ar">دفتر البيت — سياسة الخصوصية · نسخة النشر الأولى (nosms) · إصدار التطبيق 2.1.2-g</p>
+      <p class="lang-en">Daftar Beit — Privacy Policy · First release build (nosms) · App version 2.1.2-g</p>
+    </footer>
+
+    <script>
+      (function () {
+        var buttons = document.querySelectorAll('[data-setlang]');
+        function setLang(mode) {
+          document.body.setAttribute('data-lang', mode);
+          document.documentElement.setAttribute('lang', mode === 'en' ? 'en' : 'ar');
+          buttons.forEach(function (b) {
+            b.setAttribute('aria-pressed', b.getAttribute('data-setlang') === mode ? 'true' : 'false');
+          });
+        }
+        buttons.forEach(function (b) {
+          b.addEventListener('click', function () { setLang(b.getAttribute('data-setlang')); });
+        });
+      })();
+    </script>
+  </body>
+</html>
